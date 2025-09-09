@@ -1,0 +1,3 @@
+"Hello my name is Junior Gonzalez and this is a sample file for my Caesar Cipher project using C++.
+This is the culmination project for my CSC116 Object Oriented Programming Course in my Computer Engineering Degree at Vaughn College of Aeronautics and Technology.
+Take Care :)"

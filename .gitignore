@@ -1,0 +1,27 @@
+# Build directories
+/build/
+/bin/
+/obj/
+/out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.suo
+*.user
+*.userosscache
+*.vcxproj.user
+*.idea/
+*.vscode/
+
+# Compiled files
+*.exe
+*.o
+*.dll
+*.class
+
+# Python
+__pycache__/
+*.pyc
